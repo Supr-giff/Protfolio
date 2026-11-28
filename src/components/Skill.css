@@ -1,0 +1,25 @@
+.skill-card {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.in-progress {
+    color: orange;
+}
+.completed {
+    color: green;
+}
+.completed:hover {
+    color: lightgreen;
+}
+
+.unknown-status {
+    color: red;
+}
+
+.skill-status {
+    font-weight: bold;
+    font-size: 15px;
+}

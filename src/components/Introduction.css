@@ -1,0 +1,12 @@
+.introduction {
+    text-align: center;
+}
+.intro-name {
+    font-size: 36px;
+}
+.intro-profession {
+    color: grey;
+}
+.intro-description {
+    font-size: 16px;
+}

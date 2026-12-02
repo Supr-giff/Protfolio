@@ -35,3 +35,32 @@ export const skills = [
     }
 ];
 
+export const navigationItems = [
+    { id: 1, label: "Projects" },
+    { id: 2, label: "Experience" },
+    { id: 3, label: "About" },
+    { id: 4, label: "Contact" },
+];
+
+export const socialLinks = [
+    {
+        id: 1,
+        label: "GitHub",
+        url: "https://github.com/Supr-giff"
+    },
+    {
+        id: 2,
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/in/supreem-thapa-886163293/"
+    },
+    {
+        id: 3,
+        label: "JavaScript",
+        url: "https://onecompiler.com/@456s5uypj"
+    },
+    {
+        id: 4,
+        label: "Email",
+        url: "mailto:supreemthapa22@gmail.com"
+    }
+];

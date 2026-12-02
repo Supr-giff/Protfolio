@@ -1,0 +1,25 @@
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.navigation-button {
+    padding: 12px 24px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #333333;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.navigation-button:hover {
+    background-color: #222222;
+    color: #ffffff;
+    border-color: #222222;
+}

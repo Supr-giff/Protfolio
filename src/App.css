@@ -1,8 +1,17 @@
 .portfolio {
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
     min-height: 100vh;
-    padding: 24px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+.page-content {
+    width: 100%;
+    max-width: 800px;
+    flex: 1;
+    padding: 40px 0;
 }

@@ -1,0 +1,51 @@
+.project-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 24px;
+    margin: 20px 0;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.project-card h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.project-technologies span {
+    background-color: #f0f0f0;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.project-status {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.project-card a {
+    display: inline-block;
+    color: #222222;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+}

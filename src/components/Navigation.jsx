@@ -1,22 +1,18 @@
 import "./Navigation.css";
+import { NavLink } from "react-router-dom";
 
 
-function Navigation({items, onSelect}) {
-
-    function handleNavigationClick(label) {
-        onSelect(label);
-        console.log(`Selected section: ${label}`);
-    }
+function Navigation({items}) {
 
     const navigationButtons = items.map(item => {
         return (
-            <button
+            <NavLink
                 key={item.id}
+                to={item.path}
                 className="navigation-button"
-                onClick={() => handleNavigationClick(item.label)}
             >
                 {item.label}
-            </button>
+            </NavLink>
         );
     });
 

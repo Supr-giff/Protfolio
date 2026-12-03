@@ -1,34 +1,28 @@
 import './App.css'
-import { useState } from "react";
-import Introduction from "./components/Introduction.jsx";
-import {personalInfo, navigationItems, socialLinks} from "./data/portfolio.js";
-import Navigation from "./components/Navigation.jsx";
-import SocialLinks from "./components/SocialLinks.jsx";
-import Projects from "./components/Projects.jsx";
-import Experience from "./components/Experience.jsx";
-import About from "./components/About.jsx";
-import Contact from "./components/Contact.jsx";
+import Projects from "./pages/Projects.jsx";
+import { Routes, Route } from "react-router-dom";
+import Home from "./pages/Home.jsx";
+import Layout from "./components/Layout.jsx";
+import ProjectDetails from "./pages/ProjectDetails.jsx";
+import NotFound from "./pages/NotFound.jsx";
+import Experience from "./pages/Experience.jsx";
+import About from "./pages/About.jsx";
 
 function App() {
 
-    const [selectedSection, setSelectedSection] = useState(null);
     return (
-        <main className="portfolio">
-          <Introduction info={personalInfo} />
-            <Navigation
-                items={navigationItems}
-                onSelect={setSelectedSection}
-            />
+        <Routes>
+            <Route path="/" element={<Layout />} >
 
-            {selectedSection === "Projects" && <Projects />}
-            {selectedSection === "Experience" && <Experience />}
-            {selectedSection === "About" && <About />}
-            {selectedSection === "Contact" && <Contact />}
-
-            <SocialLinks links={socialLinks} />
-
-        </main>
-
+                <Route index element={<Home />} />
+                <Route path="/projects" element={<Projects />} />
+                <Route path="projects/:id" element={<ProjectDetails />} />
+                <Route path="*" element={<NotFound />} />
+                <Route path="experience" element={<Experience />} />
+                <Route path="about" element={<About />} />
+                
+            </Route>
+        </Routes>
   );
 }
 

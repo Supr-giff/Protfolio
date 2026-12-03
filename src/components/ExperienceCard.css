@@ -1,0 +1,41 @@
+.experience-card {
+    width: 100%;
+    max-width: 750px;
+    padding: 28px;
+    margin: 24px 0;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+}
+
+.experience-card h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.experience-card h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #555555;
+    margin: 8px 0;
+}
+
+.experience-card p {
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.project-responsibilities {
+    margin: 24px 0;
+}
+
+.project-responsibilities ul {
+    padding-left: 20px;
+}
+
+.project-responsibilities li {
+    color: #444444;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}

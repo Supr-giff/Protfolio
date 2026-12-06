@@ -8,4 +8,4 @@ A personal developer portfolio built with React and JavaScript to showcase my so
 - Contact: Contact form interface with React state management in progress.
 - Navigation: Client-side routing, shared layout and a custom not-found page.
 
-## Supreem Thapa - Computer Science student ans aspiring full-stack software developer.
+### Supreem Thapa - Computer Science student and aspiring full-stack software developer.

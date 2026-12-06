@@ -5,7 +5,15 @@ function SkillCategory({ skill }) {
     return (
         <section>
             <h2>{category}</h2>
-            <p>{technologies}</p>
+            <div className = "project-technologies">
+                {technologies.map(technology => {
+                   return (
+                       <span key={technology}>
+                        {technology}
+                    </span>
+                   );
+                })}
+            </div>
         </section>
     );
 }

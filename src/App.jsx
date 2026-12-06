@@ -7,6 +7,8 @@ import ProjectDetails from "./pages/ProjectDetails.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import Experience from "./pages/Experience.jsx";
 import About from "./pages/About.jsx";
+import Contact from "./pages/Contact.jsx";
+
 
 function App() {
 
@@ -20,6 +22,7 @@ function App() {
                 <Route path="*" element={<NotFound />} />
                 <Route path="experience" element={<Experience />} />
                 <Route path="about" element={<About />} />
+                <Route path="contact" element={<Contact />} />
                 
             </Route>
         </Routes>
